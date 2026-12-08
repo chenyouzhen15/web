@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>光咖啡 light Café｜讓陽光灑進生活，慢下腳步的舒心角落</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 頂部自備杯折抵政策宣傳條 -->
+  <div class="top-announcement-bar">
+    🌱 實踐永續綠色生活！自備外帶杯即可享 10 元折抵優惠
+  </div>
+
+  <!-- Toast 成功通知 -->
+  <div id="toast" class="toast-notify">
+    <span>✓</span> <span id="toast-text">已收到您的預約！我們將盡速與您聯繫確認。</span>
+  </div>
+
+  <!-- 導覽列 -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand-logo">
+        <span>光咖啡</span> light Café
+      </a>
+      <nav class="nav-links">
+        <a href="#about">品牌起點</a>
+        <a href="#values">三大堅持</a>
+        <a href="#menu">特色菜單</a>
+        <a href="#events">體驗活動</a>
+        <a href="#rules">入店須知</a>
+        <a href="#location">門市地圖</a>
+      </nav>
+      <button class="btn btn-accent open-modal-btn" style="min-height: 40px; padding: 0.5rem 1.2rem;">
+        預約體驗課
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 區塊一：Hero 首屏區 -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge badge-gold">2024 返鄉創立・老樟樹下的日常</span>
+          <h1>讓陽光灑進生活<br>慢下腳步的舒心角落</h1>
+          <p>結合在地風味與溫暖手作，在老樟樹下尋找屬於你的日常咖啡香。讓陽光與咖啡香交織出一天中最舒心的時刻。</p>
+          <div class="hero-actions">
+            <button class="btn btn-accent open-modal-btn">預約手沖體驗課</button>
+            <a href="#menu" class="btn btn-outline-gold">探索在地菜單</a>
+          </div>
+          <div class="trust-checks">
+            <span>✓ 內用免費 Wi-Fi & 插座</span>
+            <span>✓ 平日內用不限時</span>
+            <span>✓ 戶外樹蔭寵物友善</span>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <img src="images/hero.jpg" alt="老樟樹下的光咖啡 light Café 陽光灑落戶外座位" class="hero-main-img" loading="eager">
+          <div class="hero-image-caption">
+            <span>🌳 老樟樹下戶外樹蔭 10 席 ｜ 室內木質 25 席</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊二：品牌起點與三大堅持 -->
+    <section id="about" class="section-py">
+      <div class="container">
+        <div class="story-card">
+          <h2 style="color: var(--color-primary); margin-bottom: 0.8rem; font-size: 1.6rem;">
+            陽光與家鄉，我們的起點
+          </h2>
+          <p>
+            「光咖啡 light Café」由兩位行銷與流通管理系畢業生於 2024 年回到家鄉共同創立。店名源自對陽光的喜愛——我們希望這裡不只是一家咖啡廳，更是一個讓人放慢腳步、感受大自然與生活節奏的溫暖空間。坐在老樟樹下，讓陽光與咖啡香交織出您一天中最舒心的時刻。
+          </p>
+        </div>
+
+        <div id="values" class="section-header">
+          <h2>在地土地與環境的溫暖連結</h2>
+          <p>我們深信每一杯咖啡與甜點，都是串聯人與土地的美好媒介</p>
+        </div>
+
+        <div class="cards-grid-3">
+          <div class="value-card">
+            <div class="icon">🧑‍🌾</div>
+            <h3>在地烘豆師嚴選</h3>
+            <p>嚴選台灣在地烘豆師精心烘焙的咖啡豆，呈現豐沛且層次分明的產區風味。</p>
+          </div>
+          <div class="value-card">
+            <div class="icon">🥚</div>
+            <h3>小農新鮮直送</h3>
+            <p>甜點與餐點皆使用在地小農新鮮雞蛋與時令水果，用心把關每一道安心滋味。</p>
+          </div>
+          <div class="value-card">
+            <div class="icon">🌱</div>
+            <h3>永續綠色生活</h3>
+            <p>鼓勵與我們一起保護環境！自備外帶杯即可享 10 元折抵優惠，為土地盡一份心。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊三：特色菜單 -->
+    <section id="menu" class="section-py bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>特色菜單｜手沖與在地手作甜點</h2>
+          <p>手機端可向右滑動瀏覽所有精選品項</p>
+        </div>
+
+        <div class="menu-scroll-container">
+          <!-- 菜單 1 -->
+          <div class="menu-card">
+            <div class="menu-img-wrap">
+              <img src="images/pourover.jpg" alt="手沖單品咖啡 依當季嚴選豆種" class="menu-card-img" loading="lazy">
+            </div>
+            <h3>手沖單品咖啡</h3>
+            <p>依當季嚴選豆種選擇，極致展現產區花果酸甜與細緻風味。</p>
+            <div class="menu-price">NT$ 155 – 225</div>
+          </div>
+
+          <!-- 菜單 2 -->
+          <div class="menu-card">
+            <div class="menu-img-wrap">
+              <img src="images/latte.jpg" alt="經典義式拿鐵 濃縮與奶香平衡" class="menu-card-img" loading="lazy">
+            </div>
+            <h3>經典義式拿鐵</h3>
+            <p>香醇濃縮與在地牧場鮮乳經典奶香的和諧平衡，溫潤順口。</p>
+            <div class="menu-price">NT$ 125</div>
+          </div>
+
+          <!-- 菜單 3 -->
+          <div class="menu-card">
+            <div class="menu-img-wrap">
+              <img src="images/latte.jpg" alt="季節限定特調 桂花烏龍與鳳梨氣泡美式" class="menu-card-img" loading="lazy">
+            </div>
+            <h3>季節限定特調</h3>
+            <p>春季「桂花烏龍拿鐵」、夏季「鳳梨氣泡美式」，四季不同驚喜。</p>
+            <div class="menu-price">NT$ 165</div>
+          </div>
+
+          <!-- 菜單 4 -->
+          <div class="menu-card">
+            <div class="menu-img-wrap">
+              <img src="images/dessert.jpg" alt="小農手作鬆餅 新鮮雞蛋現烤" class="menu-card-img" loading="lazy">
+            </div>
+            <h3>在地鬆餅</h3>
+            <p>採用小農新鮮雞蛋現烤製作，外酥內軟（可調整為蛋奶素）。</p>
+            <div class="menu-price">NT$ 185</div>
+          </div>
+
+          <!-- 菜單 5 -->
+          <div class="menu-card">
+            <div class="menu-img-wrap">
+              <img src="images/dessert.jpg" alt="戚風蛋糕 蓬鬆綿密" class="menu-card-img" loading="lazy">
+            </div>
+            <h3>戚風蛋糕</h3>
+            <p>蓬鬆綿密的純粹口感，蘊含在地小農雞蛋的濃郁自然香氣。</p>
+            <div class="menu-price">NT$ 115</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊四：活動與體驗 -->
+    <section id="events" class="section-py">
+      <div class="container">
+        <div class="section-header">
+          <h2>老樟樹下的社群聚落</h2>
+          <p>在咖啡香裡學習沖煮技巧，在週末陽光下感受小農與創作者的熱情</p>
+        </div>
+
+        <div class="events-grid">
+          <!-- 活動 1 -->
+          <div class="event-card featured">
+            <div>
+              <span class="badge badge-gold">每月兩次・精緻小班</span>
+              <div class="event-img-wrap">
+                <img src="images/workshop.jpg" alt="手沖咖啡體驗課 專業吧檯教學" class="event-card-img" loading="lazy">
+              </div>
+              <div class="event-header">
+                <h3>01 / 手沖咖啡體驗課</h3>
+                <p style="color: var(--color-text-muted); font-size: 0.95rem;">
+                  想親手沖出一杯好咖啡嗎？由專業視角帶您探索咖啡豆風味與注水萃取細節。
+                </p>
+              </div>
+              <ul class="event-meta">
+                <li>💰 <strong>費用：</strong>NT$ 600 / 人（含 100 公克嚴選咖啡豆帶回家）</li>
+                <li>👥 <strong>名額：</strong>上限 6 人（需事先預約報名）</li>
+                <li>📍 <strong>地點：</strong>光咖啡吧檯教學區</li>
+              </ul>
+            </div>
+            <button class="btn btn-accent btn-block open-modal-btn">立即預約手沖課程</button>
+          </div>
+
+          <!-- 活動 2 -->
+          <div class="event-card">
+            <div>
+              <span class="badge badge-green">每月首週六・免費入場</span>
+              <div class="event-img-wrap">
+                <img src="images/market.jpg" alt="老樟樹下陽光小農市集 露天聚會" class="event-card-img" loading="lazy">
+              </div>
+              <div class="event-header">
+                <h3>02 / 陽光小農市集</h3>
+                <p style="color: var(--color-text-muted); font-size: 0.95rem;">
+                  每月第一個週六，老樟樹下的熱鬧聚會！集結在地優質農特產品與手作好物。
+                </p>
+              </div>
+              <ul class="event-meta">
+                <li>🕒 <strong>時間：</strong>每月第一個週六 10:00 – 14:00</li>
+                <li>🌳 <strong>地點：</strong>光咖啡店門口老樟樹下露天廣場</li>
+                <li>🧺 <strong>展售：</strong>小農時令生鮮蔬果、手工烘焙與文創工藝</li>
+              </ul>
+            </div>
+            <a href="#location" class="btn btn-primary btn-block">查看市集交通與地圖</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊五：入店須知與服務 -->
+    <section id="rules" class="section-py bg-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2>入店須知與貼心服務</h2>
+          <p>為了維護每位造訪者的舒心時光，請留意以下入店守則</p>
+        </div>
+
+        <div class="amenities-bar">
+          <div class="amenity-chip">🪑 室內 25 席 ｜ 戶外 10 席</div>
+          <div class="amenity-chip">📶 全區免費高速 Wi-Fi</div>
+          <div class="amenity-chip">🔌 充足充電插座</div>
+          <div class="amenity-chip">💳 現金 / 信用卡 / 多元行動支付</div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>用餐時間如何計算？平日有時間限制嗎？</h3>
+              <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-body">
+              <p>平日內用完全不限時間，歡迎帶著書籍或筆電享受悠閒午後；週六、日與例假日每組內用限時 1.5 小時。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>可以帶毛孩寵物一同前來嗎？</h3>
+              <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-body">
+              <p>非常歡迎帶毛孩同行！為顧及所有顧客用餐體驗，寵物友善僅開放「戶外樹蔭座位區」，室內空間暫不開放寵物入內。</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header">
+              <h3>可以提前線上或電話訂位嗎？</h3>
+              <span class="faq-icon">▼</span>
+            </div>
+            <div class="faq-body">
+              <p>平日開放電話預約訂位（04-1234-1234）；為了維護公平性，週末與例假日僅提供現場候位，不開放預先訂位。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊六：門市資訊與 Google 地圖 -->
+    <section id="location" class="section-py">
+      <div class="container">
+        <div class="section-header">
+          <h2>尋找老樟樹下的咖啡香</h2>
+          <p>台中市西屯區的靜謐角落，期待與你在此慢下腳步</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info">
+            <span class="badge badge-gold" style="margin-bottom: 0.8rem;">門市資訊</span>
+            <h3>光咖啡 light Café</h3>
+            <ul class="store-details-list">
+              <li>
+                <span>📍</span>
+                <div><strong>門市地址：</strong>台中市西屯區示意路 100 號</div>
+              </li>
+              <li>
+                <span>📞</span>
+                <div><strong>聯絡電話：</strong><a href="tel:04-1234-1234" style="color: var(--color-primary); font-weight: 700;">04-1234-1234</a></div>
+              </li>
+              <li>
+                <span>🕒</span>
+                <div><strong>營業時間：</strong>週二至週日 10:00 – 19:00（每週一固定公休）</div>
+              </li>
+              <li>
+                <span>🚌</span>
+                <div><strong>交通建議：</strong>最近公車站步行約 5 分鐘。本店無專屬停車場，建議搭乘大眾運輸工具前來。</div>
+              </li>
+            </ul>
+
+            <a href="https://maps.google.com/?q=台中市西屯區示意路100號" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn btn-accent btn-block">
+              🗺️ 開啟 Google 地圖導航
+            </a>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe 
+              title="Google Maps Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14559.704207910405!2d120.6402434!3d24.1685817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x34693dc0b4d4dc05%3A0xb3665ff56d498c88!2z5Y-w5Lit5biC6KW_5bGv5Y2A!5e0!3m2!1szh-TW!2stw!4v1715000000000!5m2!1szh-TW!2stw" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin-bottom: 6px;">
+        © 2026 光咖啡 light Café. All Rights Reserved. 
+      </p>
+      <p>
+        社群追蹤：<a href="https://instagram.com/light_cafe" target="_blank" rel="noopener noreferrer">Instagram @light_cafe</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- 手機端底部固定快捷操作列 -->
+  <div class="mobile-bottom-bar">
+    <a href="tel:04-1234-1234" class="btn btn-outline-gold" style="color: var(--color-primary); border-color: var(--color-primary);">
+      📞 電話預約
+    </a>
+    <button class="btn btn-accent open-modal-btn">
+      ☕ 預約體驗課
+    </button>
+  </div>
+
+  <!-- 報名預約彈跳視窗（Modal） -->
+  <div id="booking-modal" class="modal-overlay">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close-btn">&times;</button>
+      <h3 style="color: var(--color-primary); margin-bottom: 0.5rem; font-size: 1.4rem;">
+        預約手沖咖啡體驗課
+      </h3>
+      <p style="color: var(--color-text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">
+        每班限額 6 人，費用 NT$ 600 / 人（含 100g 嚴選咖啡豆）。填寫後我們將於 24 小時內致電確認。
+      </p>
+
+      <form id="booking-form">
+        <div class="form-group">
+          <label for="user-name">您的姓名 *</label>
+          <input type="text" id="user-name" class="form-control" placeholder="請輸入姓名" required>
+        </div>
+        <div class="form-group">
+          <label for="user-phone">聯絡電話 *</label>
+          <input type="tel" id="user-phone" class="form-control" placeholder="例如：0912-345-678" required>
+        </div>
+        <div class="form-group">
+          <label for="user-count">報名人數 (上限 6 人) *</label>
+          <select id="user-count" class="form-control" required>
+            <option value="1">1 位</option>
+            <option value="2">2 位</option>
+            <option value="3">3 位</option>
+            <option value="4">4 位</option>
+            <option value="5">5 位</option>
+            <option value="6">6 位</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-accent btn-block" style="margin-top: 1.5rem;">
+          送出預約報名
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
